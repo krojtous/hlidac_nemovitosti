@@ -9012,5 +9012,21 @@
   "id": "sreality:1579159628",
   "title": "Prodej rodinného domu 185 m², pozemek 443 m²",
   "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/liberec/1579159628"
+ },
+ {
+  "date": "2026-12-14",
+  "event": "appeared",
+  "id": "sreality:1601917004",
+  "title": "Prodej bytu 4+kk 80 m²",
+  "price": 10029555,
+  "area": "Vratislavice nad Nisou",
+  "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/liberec/1601917004"
+ },
+ {
+  "date": "2026-12-14",
+  "event": "removed",
+  "id": "sreality:63512652",
+  "title": "Prodej bytu 4+1 80 m²",
+  "url": "https://www.sreality.cz/detail/prodej/byt/4+1/liberec/63512652"
  }
 ]
