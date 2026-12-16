@@ -497,7 +497,7 @@
   "id": "sreality:1271615564",
   "image": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2AMzH38tBa84xCKFIpCqZP/ae62.jpeg?fl=res,800,600,3|shr,,20|webp,60",
   "image_thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2AMzH38tBa84xCKFIpCqZP/ae62.jpeg?fl=res,100,100,1|jpg,80",
-  "is_new": true,
+  "is_new": false,
   "land_area_m2": null,
   "last_seen": "2026-12-16",
   "lat": 50.727894175525,
@@ -2875,7 +2875,7 @@
   "image_thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24F7YImHZcG/d208.jpeg?fl=res,100,100,1|jpg,80",
   "is_new": false,
   "land_area_m2": null,
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "lat": 50.7432247975801,
   "location_inaccuracy": "street",
   "location_precision": "street",
@@ -2889,7 +2889,7 @@
    }
   ],
   "price_per_m2": 7356,
-  "removed_on": "2026-12-16",
+  "removed_on": null,
   "source": "sreality",
   "title": "Prodej stavebního pozemku 500 m²",
   "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/liberec/3887890508"

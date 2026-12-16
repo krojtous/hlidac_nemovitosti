@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:58+00:00",
+ "generated_at": "2026-12-16T15:52+00:00",
  "count": 101,
  "criteria": {
   "areas": [
@@ -70,39 +70,6 @@
   "sreality:49602636"
  ],
  "listings": [
-  {
-   "id": "sreality:1271615564",
-   "source": "sreality",
-   "deal": "prodej",
-   "category": "pozemek",
-   "location_precision": "ward",
-   "location_inaccuracy": "ward",
-   "title": "Prodej stavebního pozemku 1247 m²",
-   "price": 3200000,
-   "area_m2": 1247,
-   "land_area_m2": null,
-   "disposition": null,
-   "city": "Jablonec nad Nisou",
-   "address": "Proseč nad Nisou",
-   "lat": 50.727894175525,
-   "lon": 15.1187578321082,
-   "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/jablonec-nad-nisou/1271615564",
-   "image": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2AMzH38tBa84xCKFIpCqZP/ae62.jpeg?fl=res,800,600,3|shr,,20|webp,60",
-   "image_thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2AMzH38tBa84xCKFIpCqZP/ae62.jpeg?fl=res,100,100,1|jpg,80",
-   "price_per_m2": 2566,
-   "matched_area": "Vratislavice nad Nisou",
-   "distance_km": 2.85,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "removed_on": null,
-   "is_new": true,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "price": 3200000
-    }
-   ]
-  },
   {
    "address": "Liberec-Vratislavice nad Nisou",
    "area_m2": 1603,
@@ -1425,7 +1392,7 @@
    "image_thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/kPWfy1wi0LBip24F7YImHZcG/d208.jpeg?fl=res,100,100,1|jpg,80",
    "is_new": false,
    "land_area_m2": null,
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "lat": 50.7432247975801,
    "location_inaccuracy": "street",
    "location_precision": "street",
@@ -1439,7 +1406,7 @@
     }
    ],
    "price_per_m2": 7356,
-   "removed_on": "2026-12-16",
+   "removed_on": null,
    "source": "sreality",
    "title": "Prodej stavebního pozemku 500 m²",
    "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/liberec/3887890508"
@@ -3499,6 +3466,39 @@
    "source": "sreality",
    "title": "Prodej bytu 4+kk 80 m²",
    "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/liberec/1601917004"
+  },
+  {
+   "address": "Proseč nad Nisou",
+   "area_m2": 1247,
+   "category": "pozemek",
+   "city": "Jablonec nad Nisou",
+   "deal": "prodej",
+   "disposition": null,
+   "distance_km": 2.85,
+   "first_seen": "2026-12-16",
+   "id": "sreality:1271615564",
+   "image": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2AMzH38tBa84xCKFIpCqZP/ae62.jpeg?fl=res,800,600,3|shr,,20|webp,60",
+   "image_thumb": "https://d18-a.sdn.cz/d_18/c_img_qI_B/oO2AMzH38tBa84xCKFIpCqZP/ae62.jpeg?fl=res,100,100,1|jpg,80",
+   "is_new": false,
+   "land_area_m2": null,
+   "last_seen": "2026-12-16",
+   "lat": 50.727894175525,
+   "location_inaccuracy": "ward",
+   "location_precision": "ward",
+   "lon": 15.1187578321082,
+   "matched_area": "Vratislavice nad Nisou",
+   "price": 3200000,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "price": 3200000
+    }
+   ],
+   "price_per_m2": 2566,
+   "removed_on": null,
+   "source": "sreality",
+   "title": "Prodej stavebního pozemku 1247 m²",
+   "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/jablonec-nad-nisou/1271615564"
   }
  ]
 }
