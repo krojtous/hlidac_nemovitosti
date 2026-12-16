@@ -9028,5 +9028,21 @@
   "id": "sreality:63512652",
   "title": "Prodej bytu 4+1 80 m²",
   "url": "https://www.sreality.cz/detail/prodej/byt/4+1/liberec/63512652"
+ },
+ {
+  "date": "2026-12-16",
+  "event": "appeared",
+  "id": "sreality:1271615564",
+  "title": "Prodej stavebního pozemku 1247 m²",
+  "price": 3200000,
+  "area": "Vratislavice nad Nisou",
+  "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/jablonec-nad-nisou/1271615564"
+ },
+ {
+  "date": "2026-12-16",
+  "event": "removed",
+  "id": "sreality:3887890508",
+  "title": "Prodej stavebního pozemku 500 m²",
+  "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/liberec/3887890508"
  }
 ]
