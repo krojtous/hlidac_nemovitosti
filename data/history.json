@@ -9044,5 +9044,23 @@
   "id": "sreality:3887890508",
   "title": "Prodej stavebního pozemku 500 m²",
   "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/liberec/3887890508"
+ },
+ {
+  "date": "2026-12-18",
+  "event": "appeared",
+  "id": "sreality:2512998476",
+  "title": "Prodej rodinného domu 143 m², pozemek 269 m²",
+  "price": 10990000,
+  "area": "Vratislavice nad Nisou",
+  "url": "https://www.sreality.cz/detail/prodej/dum/rodinny/liberec/2512998476"
+ },
+ {
+  "date": "2026-12-18",
+  "event": "appeared",
+  "id": "sreality:887705676",
+  "title": "Pronájem rodinného domu 140 m², pozemek 2500 m²",
+  "price": 29000,
+  "area": "Vratislavice nad Nisou",
+  "url": "https://www.sreality.cz/detail/pronajem/dum/rodinny/liberec/887705676"
  }
 ]
