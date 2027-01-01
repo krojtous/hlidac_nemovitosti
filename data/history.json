@@ -9127,5 +9127,32 @@
   "id": "sreality:2211213388",
   "title": "Prodej stavebního pozemku 1056 m²",
   "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/liberec/2211213388"
+ },
+ {
+  "date": "2027-01-01",
+  "event": "appeared",
+  "id": "sreality:459493452",
+  "title": "Prodej bytu 4+kk 84 m²",
+  "price": 7840000,
+  "area": "Vratislavice nad Nisou",
+  "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/liberec/459493452"
+ },
+ {
+  "date": "2027-01-01",
+  "event": "appeared",
+  "id": "sreality:798904396",
+  "title": "Prodej bytu 4+1 101 m²",
+  "price": 6900000,
+  "area": "Vratislavice nad Nisou",
+  "url": "https://www.sreality.cz/detail/prodej/byt/4+1/liberec/798904396"
+ },
+ {
+  "date": "2027-01-01",
+  "event": "appeared",
+  "id": "sreality:1944866892",
+  "title": "Prodej stavebního pozemku 1056 m²",
+  "price": 3550000,
+  "area": "Vratislavice nad Nisou",
+  "url": "https://www.sreality.cz/detail/prodej/pozemek/bydleni/liberec/1944866892"
  }
 ]
